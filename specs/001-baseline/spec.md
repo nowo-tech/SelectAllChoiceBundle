@@ -89,7 +89,7 @@ A form with grouped choices (e.g. permissions by module) shows one "Select all i
 
 ## Success Criteria
 
-- **SC-001**: **92/92** files mapped in [`code-inventory.md`](code-inventory.md).
+- **SC-001**: **94/94** files mapped in [`code-inventory.md`](code-inventory.md).
 - **SC-002**: Config keys match [`docs/CONFIGURATION.md`](../../docs/CONFIGURATION.md).
 - **SC-003**: PHPUnit + Vitest + PHPStan pass in CI.
 - **SC-004**: Partial/indeterminate selection behaviour covered by tests.
